@@ -57,7 +57,7 @@ export function getEcosystemAreas(): EcosystemArea[] {
     id: "tactidraw",
     title: "Opponent Video Analysis",
     description: "Análise de vídeo, desenho tático e construção de apresentações.",
-    url: tactiDrawUrl,
+    url: `${tactiDrawUrl.replace(/\/+$/, "")}/?area=opponent-teams`,
     icon: "presentation",
   });
 
@@ -65,7 +65,7 @@ export function getEcosystemAreas(): EcosystemArea[] {
     id: "gameplan",
     title: "GamePlan",
     description: "Planeamento do jogo com apresentações próprias e a mesma biblioteca de vídeos.",
-    url: gamePlanUrl,
+    url: `${gamePlanUrl.replace(/\/+$/, "")}/?area=opponent-teams`,
     icon: "presentation",
   });
 
@@ -99,7 +99,7 @@ export function getEcosystemAreas(): EcosystemArea[] {
           id: "goals-scored",
           title: "Goals Scored",
           description: "Padrões e contexto dos golos marcados pelo adversário.",
-          url: "https://football-analysis1.vercel.app/",
+          url: "https://football-analysis1.vercel.app/?area=opponent-teams",
           icon: "goal",
           status: "available",
         },
@@ -187,7 +187,7 @@ export function getEcosystemAreas(): EcosystemArea[] {
           id: "our-team-goals-scored",
           title: "Goals Scored",
           description: "Patterns and context behind the goals scored by our team.",
-          url: "https://football-analysis1.vercel.app/",
+          url: "https://football-analysis1.vercel.app/?area=our-team",
           icon: "goal",
           status: "available",
         },
@@ -337,6 +337,7 @@ export function getEcosystemAreas(): EcosystemArea[] {
           ...tactiDraw,
           id: "individual-technical-video-analysis",
           title: "Video Analysis",
+          url: `${tactiDrawUrl.replace(/\/+$/, "")}/?area=individual-technique`,
           description: "Video analysis and drawing for individual technical development.",
         },
       ],
@@ -360,12 +361,14 @@ export function getEcosystemAreas(): EcosystemArea[] {
           ...gamePlan,
           id: "collective-tactical-studies-reports",
           title: "Studies and Reports",
+          url: `${gamePlanUrl.replace(/\/+$/, "")}/?area=collective-tactics`,
           description: "Collective studies and game-plan preparation.",
         },
         {
           ...tactiDraw,
           id: "collective-tactical-video-analysis",
           title: "Video Analysis",
+          url: `${tactiDrawUrl.replace(/\/+$/, "")}/?area=collective-tactics`,
           description: "Video analysis and drawing of collective behaviours.",
         },
       ],
