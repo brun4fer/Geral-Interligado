@@ -323,7 +323,7 @@ export function getEcosystemAreas(): EcosystemArea[] {
       title: "Individual technique",
       description: "Specific technical work by position, role and player.",
       icon: "individual",
-      accent: "#67e8f9",
+      accent: "#facc15",
       products: [
         {
           id: "individual-technical-coding-analysis",
